@@ -1,0 +1,84 @@
+<h1>
+<a id="user-content-准备工作" class="anchor" href="#%E5%87%86%E5%A4%87%E5%B7%A5%E4%BD%9C" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>准备工作</h1>
+<ul>
+<li>idea</li>
+<li>jdk1.8</li>
+<li>maven</li>
+</ul>
+<p>以上三个程序必须提前安装好，把jdk和maven添加到环境变量里，确保在任何目录都可以执行<code>mvn --version</code>和<code>java --version</code>
+两个命令。</p>
+<p>安装过程在此不多做赘述，请参考网上文章。</p>
+<h1>
+<a id="user-content-扩展安装" class="anchor" href="#%E6%89%A9%E5%B1%95%E5%AE%89%E8%A3%85" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>扩展安装</h1>
+<ul>
+<li>sqlmap （爬虫时扫描注入会用到）</li>
+<li>nmap （端口扫描时会用到）</li>
+<li>awvs （深度扫描时会用到）</li>
+<li>metasploit （MSF控制台会用到）</li>
+<li>python （自己扩展python插件时会用到）</li>
+</ul>
+<p>以上不是安装必须条件，不会影响框架启动。</p>
+<h1>
+<a id="user-content-修改配置" class="anchor" href="#%E4%BF%AE%E6%94%B9%E9%85%8D%E7%BD%AE" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>修改配置</h1>
+<p>用编辑器打开<code>\web\src\main\resources\application.properties</code></p>
+<p><img src="https://raw.githubusercontent.com/iSafeBlue/TrackRay/master/img/14.png" alt=""></p>
+<h3>
+<a id="user-content-需要改动的地方" class="anchor" href="#%E9%9C%80%E8%A6%81%E6%94%B9%E5%8A%A8%E7%9A%84%E5%9C%B0%E6%96%B9" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>需要改动的地方</h3>
+<h4>
+<a id="user-content-数据库路径" class="anchor" href="#%E6%95%B0%E6%8D%AE%E5%BA%93%E8%B7%AF%E5%BE%84" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>数据库路径</h4>
+<p><code>database.dir</code>数据库文件存放路径，请修改到存在的文件夹。</p>
+<h4>
+<a id="user-content-启动端口" class="anchor" href="#%E5%90%AF%E5%8A%A8%E7%AB%AF%E5%8F%A3" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>启动端口</h4>
+<p><code>server.port</code>服务启动端口，默认8080</p>
+<h4>
+<a id="user-content-msf" class="anchor" href="#msf" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>Msf</h4>
+<p>安装好metasploit后，到msf目录下执行 <code>msfrpcd -U msf -P msf -S -f</code></p>
+<pre><code>metasploit.host=127.0.0.1:55553 //msfrpc服务主机+端口
+metasploit.user=msf //用户名
+metasploit.pass=msf //密码
+</code></pre>
+<h4>
+<a id="user-content-awvs" class="anchor" href="#awvs" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>awvs</h4>
+<p>如果你的服务器安装了AWVS，可以去创建一个API KEY，然后修改相关配置。</p>
+<pre><code>awvs.host=https://127.0.0.1:3443 //awvs主机+端口
+awvs.key=1986a***********3f7 // awvs api key
+</code></pre>
+<h4>
+<a id="user-content-censys" class="anchor" href="#censys" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>censys</h4>
+<p>如果你有censys账号，可以修改相关配置，能扫描出更多资产。</p>
+<pre><code>censys.appid=2498685c-******4b8935820ed
+censys.secret=z66tNlu******kI20c
+</code></pre>
+<h4>
+<a id="user-content-sqlmap" class="anchor" href="#sqlmap" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>sqlmap</h4>
+<p>sqlmap会在爬虫扫描时调用，下载好sqlmap后，执行 <code>python sqlmapapi.py -s </code>
+让sqlmap api服务启动，然后修改相关配置</p>
+<pre><code>sqlmap.root=http://127.0.0.1:8775
+</code></pre>
+<h1>
+<a id="user-content-运行" class="anchor" href="#%E8%BF%90%E8%A1%8C" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>运行</h1>
+<h2>
+<a id="user-content-idea-内运行" class="anchor" href="#idea-%E5%86%85%E8%BF%90%E8%A1%8C" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>IDEA 内运行</h2>
+<p>idea自动构建项目时会提醒
+<img src="https://raw.githubusercontent.com/iSafeBlue/TrackRay/master/img/13.png" alt=""></p>
+<p>选择<code>import changes</code>，等待依赖包下载完成。</p>
+<p>项目构建完成后运行<code>WebApplication.java</code>
+<img src="https://raw.githubusercontent.com/iSafeBlue/TrackRay/master/img/11.png" alt=""></p>
+<h2>
+<a id="user-content-maven打包运行" class="anchor" href="#maven%E6%89%93%E5%8C%85%E8%BF%90%E8%A1%8C" aria-hidden="true"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z"></path></svg></a>maven打包运行</h2>
+<p>在项目的根目录 运行命令 <code>mvn clean package </code></p>
+<p><img src="https://raw.githubusercontent.com/iSafeBlue/TrackRay/master/img/15.png" alt=""></p>
+<p>然后maven会根据你的配置自动下载相关依赖并编译项目。</p>
+<p>如果打包成功则会提示</p>
+<pre><code>[INFO] trackray framework ................................. SUCCESS [  0.005 s]
+[INFO] base ............................................... SUCCESS [ 14.350 s]
+[INFO] module ............................................. SUCCESS [  5.066 s]
+[INFO] web ................................................ SUCCESS [  7.370 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+</code></pre>
+<p>编译成功后会在web模块下创建一个target目录。web-0.0.1-SNAPSHOT.jar 就是编译好的jar包</p>
+<p>直接运行即可</p>
+<p><code>java -jar xxx.jar</code></p>
+<p><img src="https://raw.githubusercontent.com/iSafeBlue/TrackRay/master/img/12.png" alt=""></p>
+<p>注意有ERROR标识的日志，如遇异常可提交issue。</p>
